@@ -1,0 +1,11 @@
+# Generated plot images (run-time artefacts)
+*.png
+
+# Python byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
